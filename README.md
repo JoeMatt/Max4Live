@@ -1,5 +1,8 @@
 # Max4Live
 
+[![Latest release](https://img.shields.io/github/v/release/JoeMatt/Max4Live?label=release)](https://github.com/JoeMatt/Max4Live/releases/latest)
+[![License](https://img.shields.io/github/license/JoeMatt/Max4Live)](LICENSE)
+
 A repo to hold small Max for Live patches by [JoeMatt](https://github.com/JoeMatt/)
 
 More devices by me on the [Max4Live](https://maxforlive.com/profile/user/JoeM) site.
