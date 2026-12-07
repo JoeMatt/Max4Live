@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a change or new capability
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What are you trying to do?"
+      description: "Describe your workflow and where you get stuck."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "What would help?"
+      description: "Describe the behavior you would like to see."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Workarounds you tried"
+      description: "Share anything that did or did not work."
+    validations:
+      required: false
